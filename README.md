@@ -210,5 +210,8 @@ python test.py --config configs/rtdetr_cl.yaml --weights results/best_model.pth 
 
 横向对比实验：代码库设计为模块化结构。如需进行比较实验，只需修改配置文件中的 model_type 参数，或在 models/ 目录中添加新模型定义即可。
 
+## 数据集下载
+通过网盘分享的文件：SPHERE - LABELLED DATASET.zip
+链接: https://pan.baidu.com/s/1VXlh8gXrpCRdzsDyh8WAzg 提取码: SpDa
 
 
